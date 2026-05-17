@@ -1,0 +1,39 @@
+[2026-05-17T15:39:47.803+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-17T15:39:47.807+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: train_model_dag.check_data manual__2026-05-17T15:39:46.633414+00:00 [queued]>
+[2026-05-17T15:39:47.809+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: train_model_dag.check_data manual__2026-05-17T15:39:46.633414+00:00 [queued]>
+[2026-05-17T15:39:47.809+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2026-05-17T15:39:47.812+0000] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): check_data> on 2026-05-17 15:39:46.633414+00:00
+[2026-05-17T15:39:47.815+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=522) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-05-17T15:39:47.816+0000] {standard_task_runner.py:72} INFO - Started process 533 to run task
+[2026-05-17T15:39:47.816+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'train_model_dag', 'check_data', 'manual__2026-05-17T15:39:46.633414+00:00', '--job-id', '17', '--raw', '--subdir', 'DAGS_FOLDER/train_model_dag.py', '--cfg-path', '/tmp/tmp9tny_l64']
+[2026-05-17T15:39:47.817+0000] {standard_task_runner.py:105} INFO - Job 17: Subtask check_data
+[2026-05-17T15:39:47.830+0000] {task_command.py:467} INFO - Running <TaskInstance: train_model_dag.check_data manual__2026-05-17T15:39:46.633414+00:00 [running]> on host a0dc113702ae
+[2026-05-17T15:39:47.852+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='train_model_dag' AIRFLOW_CTX_TASK_ID='check_data' AIRFLOW_CTX_EXECUTION_DATE='2026-05-17T15:39:46.633414+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-17T15:39:46.633414+00:00'
+[2026-05-17T15:39:47.852+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-05-17T15:39:47.852+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-05-17T15:39:47.852+0000] {logging_mixin.py:190} INFO - Current task name:check_data state:running start_date:2026-05-17 15:39:47.807474+00:00
+[2026-05-17T15:39:47.852+0000] {logging_mixin.py:190} INFO - Dag name:train_model_dag and current dag run status:running
+[2026-05-17T15:39:47.853+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-05-17T15:39:47.855+0000] {logging_mixin.py:190} INFO - Podgląd danych:
+[2026-05-17T15:39:47.858+0000] {logging_mixin.py:190} INFO -    feature_1  feature_2  target
+0        1.0        2.0       0
+1        1.5        2.5       0
+2        2.0        3.0       1
+3        2.5        3.5       1
+4        3.0        4.0       1
+[2026-05-17T15:39:47.858+0000] {logging_mixin.py:190} INFO - Liczba rekordów:
+[2026-05-17T15:39:47.858+0000] {logging_mixin.py:190} INFO - 8
+[2026-05-17T15:39:47.858+0000] {logging_mixin.py:190} INFO - Kolumny:
+[2026-05-17T15:39:47.858+0000] {logging_mixin.py:190} INFO - ['feature_1', 'feature_2', 'target']
+[2026-05-17T15:39:47.858+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-05-17T15:39:47.861+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-05-17T15:39:47.861+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=train_model_dag, task_id=check_data, run_id=manual__2026-05-17T15:39:46.633414+00:00, execution_date=20260517T153946, start_date=20260517T153947, end_date=20260517T153947
+[2026-05-17T15:39:47.866+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2026-05-17T15:39:47.866+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2026-05-17T15:39:47.866+0000] {logging_mixin.py:190} INFO - Dag name:train_model_dag queued_at:2026-05-17 15:39:46.645595+00:00
+[2026-05-17T15:39:47.866+0000] {logging_mixin.py:190} INFO - Task hostname:a0dc113702ae operator:PythonOperator
+[2026-05-17T15:39:47.876+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-05-17T15:39:47.885+0000] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-05-17T15:39:47.885+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
